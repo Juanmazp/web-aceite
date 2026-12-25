@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cortijo el Campero</title>
+<meta name="description" content="Aceite de oliva virgen extra picual, de olivos centenarios a 1.000 metros de altitud. Botellas, cajas y packs para regalar.">
+<meta name="theme-color" content="#12170f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2312170f'/%3E%3Cellipse cx='16' cy='17' rx='7' ry='9.5' fill='%23c3cf45' transform='rotate(25 16 17)'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header class="portada">
+  <nav>
+    <a class="marca" href="#inicio">Cortijo el Campero</a>
+    <a href="#aceites">Aceites</a>
+    <a href="#pedido">Pedidos</a>
+  </nav>
+  <div class="portada-dentro" id="inicio">
+    <div class="titular">
+      <h1>Aceite de olivos centenarios</h1>
+      <p>Virgen extra de aceituna picual, cultivada a 1.000 metros de altitud y extraída en frío.</p>
+      <a class="boton" href="#aceites">Ver aceites y precios</a>
+    </div>
+    <img src="img/botella.webp" alt="Botella de 500 ml de aceite Cortijo el Campero">
+  </div>
+</header>
+
+<main>
+<section class="datos" aria-label="Características del aceite">
+  <dl>
+    <div><dt>Picual</dt><dd>La variedad de aceituna de todos nuestros aceites</dd></div>
+    <div><dt>1.000 m</dt><dd>La altitud a la que crecen los olivos</dd></div>
+    <div><dt>En frío</dt><dd>Así se extrae el aceite, de primera prensa</dd></div>
+  </dl>
+</section>
+
+<section class="aceites" id="aceites">
+  <h2>Nuestros aceites</h2>
+
+  <!-- PRECIOS: para cambiar uno, edita data-precio (el que se suma) y el texto que se ve al lado. -->
+  <div class="productos">
+    <article>
+      <div class="foto"><img src="img/botella.webp" alt="Botella de 500 ml" loading="lazy"></div>
+      <h3>Botella de 500 ml</h3>
+      <p>Virgen extra picual de olivos centenarios, para tener siempre en la mesa.</p>
+      <div class="opcion" data-nombre="Botella de 500 ml" data-precio="8">
+        <span>Una botella</span><strong>8 €</strong>
+      </div>
+      <div class="opcion" data-nombre="Caja de 6 botellas de 500 ml" data-precio="40">
+        <span>Caja de 6 <small>Ahorras 8 €</small></span><strong>40 €</strong>
+      </div>
+    </article>
+
+    <article>
+      <div class="foto"><img src="img/pack-temprano.webp" alt="Estuche con dos botellas de aceite temprano" loading="lazy"></div>
+      <h3>Pack temprano</h3>
+      <p>Estuche con dos botellas de 250 ml de aceite temprano, el que se hace con la aceituna aún verde.</p>
+      <div class="opcion" data-nombre="Pack temprano (2 botellas de 250 ml)" data-precio="10">
+        <span>Un estuche</span><strong>10 €</strong>
+      </div>
+    </article>
+
+    <article>
+      <div class="foto"><img src="img/pack-ecologico.webp" alt="Estuche con una botella de aceite temprano y otra de ecológico" loading="lazy"></div>
+      <h3>Pack temprano y ecológico</h3>
+      <p>Estuche con dos botellas de 250 ml, una de aceite temprano y otra de ecológico, para probar los dos.</p>
+      <div class="opcion" data-nombre="Pack temprano y ecológico (2 botellas de 250 ml)" data-precio="12">
+        <span>Un estuche</span><strong>12 €</strong>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="pedido" id="pedido">
+  <div class="panel">
+    <h2>Haz tu pedido</h2>
+    <div id="resumen" aria-live="polite">
+      <p>Llámanos o escríbenos por WhatsApp y dinos qué aceite quieres.</p>
+    </div>
+    <div class="acciones">
+      <a class="boton" id="whatsapp" href="https://wa.me/34696514019">Pedir por WhatsApp</a>
+      <a class="telefono" href="tel:+34696514019">696 51 40 19</a>
+    </div>
+    <p class="nota">Aquí no se paga nada. La entrega y el pago se acuerdan contigo directamente.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <span class="marca">Cortijo el Campero</span>
+  <span>Aceite de oliva virgen extra</span>
+  <a href="tel:+34696514019">696 51 40 19</a>
+</footer>
+
+<script src="pedido.js"></script>
+</body>
+</html>
